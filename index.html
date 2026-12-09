@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yunwei Li — Ph.D. Candidate, Tsinghua University</title>
+  <meta
+    name="description"
+    content="Academic homepage of Yunwei Li (李云巍), Ph.D. Candidate at Tsinghua University. Research in Generative Simulation, Multi-Agent Trajectory Modeling, Safety-Critical Evaluation (SOTIF), and RL Post-Training for Autonomous Driving."
+  />
+  <meta property="og:title" content="Yunwei Li — Academic Homepage" />
+  <meta
+    property="og:description"
+    content="Ph.D. Candidate at Tsinghua University · Autonomous Driving, Generative Simulation, SOTIF &amp; RL Post-Training."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Editorial Academic Typography (with graceful system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       Sticky Header & Navigation
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">YL</span>
+        <span class="lang-en">Yunwei Li</span>
+        <span class="lang-zh">李云巍</span>
+      </a>
+
+      <nav id="nav-links" class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">
+          <span class="lang-en">About</span>
+          <span class="lang-zh">简介</span>
+        </a>
+        <a href="#education">
+          <span class="lang-en">Education</span>
+          <span class="lang-zh">教育背景</span>
+        </a>
+        <a href="#publications">
+          <span class="lang-en">Research</span>
+          <span class="lang-zh">学术成果</span>
+        </a>
+        <a href="#standards">
+          <span class="lang-en">Standards</span>
+          <span class="lang-zh">标准与法规</span>
+        </a>
+        <a href="#experience">
+          <span class="lang-en">Experience</span>
+          <span class="lang-zh">工程实践</span>
+        </a>
+        <a href="#music">
+          <span class="lang-en">Music</span>
+          <span class="lang-zh">原创音乐</span>
+        </a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="lang-toggle" class="control-btn" type="button" aria-label="切换为中文">中文</button>
+        <button id="theme-toggle" class="control-btn icon-only" type="button" aria-label="Toggle color theme">
+          <svg id="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg id="icon-sun" style="display:none" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+        <button id="mobile-menu-btn" class="control-btn icon-only mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         Hero & Biography
+         ==================================================================== -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-portrait-wrap">
+            <img
+              src="assets/img/avatar.webp"
+              alt="Portrait of Yunwei Li"
+              class="hero-avatar"
+              width="210"
+              height="210"
+            />
+            <div class="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="lang-en">Tsinghua University · Beijing</span>
+              <span class="lang-zh">清华大学 · 北京</span>
+            </div>
+          </div>
+
+          <div class="hero-content">
+            <div class="hero-kicker">
+              <span class="lang-en">Autonomous Driving &amp; Generative AI</span>
+              <span class="lang-zh">自动驾驶 · 生成式仿真 · 预期功能安全</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="lang-en">Yunwei Li <span class="hero-name-alt">李云巍</span></span>
+              <span class="lang-zh">李云巍 <span class="hero-name-alt">Yunwei Li</span></span>
+            </h1>
+
+            <p class="hero-affiliation">
+              <span class="lang-en">
+                <strong>Ph.D. Candidate</strong>, School of Vehicle and Mobility,
+                <strong>Tsinghua University</strong> (Sep 2023 – Present)<br />
+                Advisor: <strong>Prof. Jun Li</strong> · Research Group: Intelligent Vehicle Safety &amp; SOTIF-AVLab
+              </span>
+              <span class="lang-zh">
+                <strong>清华大学车辆与运载学院</strong> 在读博士生（2023年9月 – 至今）<br />
+                导师：<strong>李骏 院士</strong> · 课题组：智能汽车安全与预期功能安全实验室（SOTIF-AVLab）
+              </span>
+            </p>
+
+            <p class="hero-bio">
+              <span class="lang-en">
+                My research focuses on bridging <strong>generative world/traffic modeling</strong> and
+                <strong>safety-critical assurance (SOTIF)</strong> for autonomous driving systems. I develop
+                semantically controllable diffusion scenario generators, large-scale safety-critical data
+                and closed-loop simulation engines, continual long-tail trajectory predictors, and
+                reinforcement learning post-training pipelines—alongside contributing directly to
+                international ADS safety standards at <strong>UNECE WP.29/GRVA</strong>.
+              </span>
+              <span class="lang-zh">
+                我的研究致力于连接<strong>生成式交通仿真与世界模型</strong>和<strong>自动驾驶预期功能安全（SOTIF）评估</strong>，重点探索语义可控扩散场景生成、大规模安全关键数据与闭环仿真引擎、长尾轨迹持续学习预测以及大模型强化学习后训练；同时深度参与
+                <strong>联合国 UNECE WP.29/GRVA</strong> 自动驾驶法规与国家标准制定工作。
+              </span>
+            </p>
+
+            <div class="interest-tags">
+              <span class="tag"><span class="lang-en">Generative Simulation</span><span class="lang-zh">生成式仿真</span></span>
+              <span class="tag"><span class="lang-en">Multi-Agent Trajectory Modeling</span><span class="lang-zh">多智能体轨迹建模</span></span>
+              <span class="tag"><span class="lang-en">Safety-Critical Evaluation &amp; SOTIF</span><span class="lang-zh">安全关键评估与 SOTIF</span></span>
+              <span class="tag"><span class="lang-en">RL Post-Training</span><span class="lang-zh">强化学习后训练</span></span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="action-pill primary" href="mailto:li-yw23@mails.tsinghua.edu.cn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span>li-yw23@mails.tsinghua.edu.cn</span>
+              </a>
+              <button
+                id="copy-email-btn"
+                type="button"
+                class="action-pill"
+                style="padding: 8px 10px;"
+                data-email="li-yw23@mails.tsinghua.edu.cn"
+                title="Copy email address"
+                aria-label="Copy email address"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+              </button>
+              <a
+                class="action-pill"
+                href="https://scholar.google.com/citations?user=xK7gxN4AAAAJ&amp;hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+                <span>Google Scholar</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Education (Compact Front Section)
+         ==================================================================== -->
+    <section id="education" class="section section-compact">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 18px;">
+          <h2 class="section-title">
+            <span class="lang-en">Education</span>
+            <span class="lang-zh">教育背景</span>
+          </h2>
+        </div>
+
+        <div class="edu-compact-grid">
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <h3 class="edu-school">
+                <span class="lang-en">Tsinghua University</span>
+                <span class="lang-zh">清华大学</span>
+              </h3>
+              <span class="exp-period">2023.09 – Present</span>
+            </div>
+            <p class="edu-degree">
+              <span class="lang-en">Ph.D. Candidate, School of Vehicle and Mobility</span>
+              <span class="lang-zh">车辆与运载学院 · 博士研究生</span>
+            </p>
+            <p class="edu-meta">
+              <span class="lang-en">Advisor: Prof. Jun Li · GPA 3.8/4.0 · First-Class Scholarship</span>
+              <span class="lang-zh">导师：李骏 院士 · GPA 3.8/4.0 · 综合一等奖学金</span>
+            </p>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <h3 class="edu-school">
+                <span class="lang-en">Beijing Institute of Technology</span>
+                <span class="lang-zh">北京理工大学</span>
+              </h3>
+              <span class="exp-period">2019.09 – 2023.06</span>
+            </div>
+            <p class="edu-degree">
+              <span class="lang-en">B.Eng., Industrial Engineering (Minor in AI)</span>
+              <span class="lang-zh">工业工程 工学学士（辅修人工智能）</span>
+            </p>
+            <p class="edu-meta">
+              <span class="lang-en">GPA 3.8/4.0 (Rank 1/52) · National Scholarship · Outstanding Graduate of Beijing</span>
+              <span class="lang-zh">GPA 3.8/4.0（排名 1/52）· 国家奖学金 · 北京市优秀毕业生</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Selected Research & Publications (Large Visual Carousel + Full Index)
+         ==================================================================== -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">
+              <span class="lang-en">Selected Research &amp; Publications</span>
+              <span class="lang-zh">代表性学术成果</span>
+            </h2>
+            <p class="section-subtitle">
+              <span class="lang-en">Browse featured frameworks &amp; demos in the large showcase carousel below (arrow keys supported; click any figure to zoom).</span>
+              <span class="lang-zh">通过下方大图轮播浏览各代表性研究框架与仿真演示（支持方向键切换、点击任意图片全屏高清放大）。</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- ===================== FEATURED RESEARCH CAROUSEL ===================== -->
+        <div id="research-carousel" class="carousel-shell" role="region" aria-label="Featured Research Carousel">
+          <div class="carousel-topbar">
+            <div class="carousel-kicker">
+              <span class="lang-en">Research Spotlight</span>
+              <span class="lang-zh">代表性研究</span>
+              <span id="carousel-counter" class="carousel-counter">1 / 8</span>
+            </div>
+            <div class="carousel-nav-group">
+              <button type="button" class="carousel-arrow" data-carousel-prev aria-label="Previous work">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <button type="button" class="carousel-arrow" data-carousel-next aria-label="Next work">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- SLIDE 1: SPATSG (IEEE ICRA 2026) -->
+          <div class="carousel-slide active" data-slide="0">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="fig">
+                <img
+                  src="assets/img/spatsg-framework.webp"
+                  alt="SPATSG Framework Overview"
+                  class="zoomable"
+                  loading="eager"
+                  data-caption-en="SPATSG (IEEE ICRA 2026): Extracting Spatiotemporal Polygon Anchors (SPAs) via DTW clustering and guiding trajectory diffusion with dynamic resampling."
+                  data-caption-zh="SPATSG（IEEE ICRA 2026）：通过 DTW 聚类自动提取时空多边形锚点（SPA），并以可微辅助损失与动态重采样引导扩散轨迹生成。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <div class="media-pane" data-pane="video">
+                <video controls preload="none" playsinline poster="assets/img/spatsg-poster.webp">
+                  <source src="assets/video/spatsg-demo.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-subtabs">
+              <div class="media-tabs">
+                <button type="button" class="media-tab active" data-pane="fig">
+                  <span class="lang-en">Framework Overview</span><span class="lang-zh">方法框架图</span>
+                </button>
+                <button type="button" class="media-tab" data-pane="video">
+                  <span class="lang-en">▶ Occlusion Simulation Video (2×)</span><span class="lang-zh">▶ 遮挡冲突仿真视频 (2×)</span>
+                </button>
+              </div>
+              <p class="media-caption">
+                <span class="lang-en">Video legend: Green = Ego · Yellow = Occluder · Red = Occluded Target (SinD, 2× speed)</span>
+                <span class="lang-zh">视频图例：绿色 = 自车 · 黄色 = 遮挡车 · 红色 = 被遮挡目标车（SinD 交叉口，2×）</span>
+              </p>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge venue">IEEE ICRA 2026</span>
+                <span class="badge role"><span class="lang-en">Co-First Author</span><span class="lang-zh">共同第一作者</span></span>
+              </div>
+              <h3 class="slide-title">Semantic-Level Conflict Traffic Scenario Generation via Spatiotemporal Polygon Anchors (SPATSG)</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li*</span>, Anran Wang*, Siyu Wu, Shengjie Fu, Shuo Feng, Hong Wang, Jun Li</p>
+              <p class="pub-summary">
+                <span class="lang-en">Introduces <strong>Spatiotemporal Polygon Anchors (SPA)</strong> as a differentiable geometric-temporal abstraction bridging high-level testing semantics (e.g., occlusion-triggered conflicts) and low-level trajectory diffusion guidance, paired with dynamic resampling for superior semantic alignment and realism.</span>
+                <span class="lang-zh">提出<strong>时空多边形锚点（SPA）</strong>作为可微分的中间语义表征，将高层测试需求（如遮挡触发冲突）转化为扩散采样引导损失，并结合动态重采样在开环与闭环测试中实现语义可控性、风险性与真实性的协同提升。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">+30% Open-Loop ESS</span>
+                <span class="stat-chip">+50% Closed-Loop ESS</span>
+                <span class="stat-chip">Lowest Motion KL (0.657)</span>
+              </div>
+              <div class="pub-links">
+                <a class="pub-link" href="https://ieeexplore.ieee.org/document/11696683" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  <span>Paper (IEEE Xplore)</span>
+                </a>
+                <button type="button" class="pub-link" data-bib-toggle="bib-slide-spatsg" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  <span>BibTeX</span>
+                </button>
+              </div>
+              <div id="bib-slide-spatsg" class="bibtex-box">
+                <button type="button" class="copy-bib-btn">Copy</button>
+                <pre>@inproceedings{li2026spatsg,
+  title={Semantic-Level Conflict Traffic Scenario Generation via Spatiotemporal Polygon Anchors},
+  author={Li, Yunwei and Wang, Anran and Wu, Siyu and Fu, Shengjie and Feng, Shuo and Wang, Hong and Li, Jun},
+  booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+  year={2026}
+}</pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 2: SinD 2.0 (TR-C Submitted) -->
+          <div class="carousel-slide" data-slide="1">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="fig">
+                <img
+                  src="assets/img/sindv2-framework.webp"
+                  alt="SinD 2.0 Dataset, Mining, and Simulation Toolchain Overview"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="SinD 2.0: Multi-city aerial trajectory dataset (4 Chinese cities, 6 signalized intersections, 4,188.25 km), automated high-risk event mining & semantic annotation, SIL closed-loop testing, and 3DGS ego-view rendering."
+                  data-caption-zh="SinD 2.0：覆盖中国4座城市6个典型信号交叉口（4188.25 km），集成高风险事件自动挖掘、语义标注、开闭环仿真测试工具链及 3DGS 自车视角渲染扩展。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge review">TR-C (Submitted)</span>
+                <span class="badge role"><span class="lang-en">First Author</span><span class="lang-zh">第一作者</span></span>
+              </div>
+              <h3 class="slide-title">SinD 2.0: Safety-Critical Data Engine, Closed-Loop Simulation &amp; 3DGS Ego-View Rendering</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li</span> et al. · Tsinghua University SOTIF-AVLab</p>
+              <p class="pub-summary">
+                <span class="lang-en">Open aerial trajectory dataset spanning six signalized intersections across four Chinese cities (4,188.25 km) with automated mining of <strong>32,682 safety-critical events</strong> and <strong>53,901 structured semantic labels</strong>, reactive closed-loop simulation, and feed-forward <strong>3DGS + DiFix3D</strong> ego-view rendering.</span>
+                <span class="lang-zh">构建覆盖西安、长春、天津、重庆四城六交叉口（累计 4,188.25 km）的开源航拍轨迹数据引擎，自动挖掘 <strong>32,682 个高风险事件</strong>与 <strong>53,901 条语义标注</strong>，并提供交互式闭环仿真及前馈 <strong>3DGS + DiFix3D</strong> 自车视角渲染工具链。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">4 Cities · 6 Intersections</span>
+                <span class="stat-chip">32,682 Critical Events</span>
+                <span class="stat-chip">Planner Collision: 52.9% → 86.8%</span>
+              </div>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/pdf/2607.16943" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  <span>Preprint (arXiv)</span>
+                </a>
+                <a class="pub-link" href="https://github.com/SOTIF-AVLab/SinD/tree/main" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  <span>Code &amp; Data (GitHub)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 3: NaFR-Diff (Under Review) -->
+          <div class="carousel-slide" data-slide="2">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="framework">
+                <img
+                  src="assets/img/nafr-framework.webp"
+                  alt="NaFR-Diff Framework Overview"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="NaFR-Diff Framework: (I) Dynamic Kinematic Feasible Region Identification, (II) Local-Distribution Active Sampling for Sparse Scenes, and (III) Guided Trajectory Diffusion over Top-k Influential Actors."
+                  data-caption-zh="NaFR-Diff 框架：（I）动态运动学可行域识别，（II）面向稀疏场景的局部经验分布主动采样，（III）面向核心影响参与者的引导扩散轨迹生成。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <div class="media-pane" data-pane="cases">
+                <img
+                  src="assets/img/nafr-cases.webp"
+                  alt="NaFR-Diff Qualitative Comparison against STRIVE, Adv-BMT, and SAFE-SIM"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="Qualitative comparison of Narrow Feasible Region scenarios: NaFR-Diff vs. NaFR-Diff w/o AS, STRIVE, Adv-BMT, and SAFE-SIM across dense & sparse urban intersections."
+                  data-caption-zh="窄可行域场景定性对比：NaFR-Diff 与消融版本及 STRIVE、Adv-BMT、SAFE-SIM 在多类城市交叉口中的生成效果对比。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-subtabs">
+              <div class="media-tabs">
+                <button type="button" class="media-tab active" data-pane="framework">
+                  <span class="lang-en">Framework Overview</span><span class="lang-zh">方法框架图</span>
+                </button>
+                <button type="button" class="media-tab" data-pane="cases">
+                  <span class="lang-en">Qualitative Cases (vs. Baselines)</span><span class="lang-zh">基线定性对比图</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge review"><span class="lang-en">Under Review</span><span class="lang-zh">在投工作</span></span>
+                <span class="badge venue">NaFR-Diff</span>
+              </div>
+              <h3 class="slide-title">Narrow-Feasible-Region Traffic Scenario Generation via Active Sampling and Guided Trajectory Diffusion</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li</span> et al. · Event-Level Controllable Scenario Generation Extension</p>
+              <p class="pub-summary">
+                <span class="lang-en">Synthesizes realistic <strong>narrow-feasible-region</strong> intersection scenarios where heterogeneous agents (vehicles, cyclists, pedestrian groups) compress the ego vehicle's kinematic drivable fan, combining sparsity-triggered local active sampling with feasible-region-loss guided diffusion over top-<em>k</em> influential actors.</span>
+                <span class="lang-zh">针对多类型交通参与者协同挤压自车动态运动学可行域的<strong>窄可行域高危场景</strong>，提出稀疏触发的局部经验分布主动采样与核心影响者筛选机制，并结合可行域损失引导扩散生成，在真实感与可行域压缩效果上全面领先 STRIVE、Adv-BMT 与 SAFE-SIM。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">Dynamic Kinematic Fan</span>
+                <span class="stat-chip">Sparsity-Triggered Active Sampling</span>
+                <span class="stat-chip">vs. STRIVE / Adv-BMT / SAFE-SIM</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 4: IEEE ITSC 2026 (NEW FIGURE!) -->
+          <div class="carousel-slide" data-slide="3">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="fig">
+                <img
+                  src="assets/img/itsc26-framework.webp"
+                  alt="IEEE ITSC 2026 Continual Fine-Tuning Framework for Edge-Case Trajectory Prediction"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="IEEE ITSC 2026: Continual Fine-Tuning Framework combining pretrained trajectory prediction priors, Fisher-information-based EWC regularization, and human critical demonstrations to adapt to long-tail edge cases while preserving naturalistic stability."
+                  data-caption-zh="IEEE ITSC 2026：结合预训练轨迹预测先验、基于 Fisher 信息矩阵的 EWC 正则化与真人高危示范数据，构建兼顾长尾风险适应与自然驾驶稳定性的自适应人类驾驶员模型。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge venue">IEEE ITSC 2026</span>
+                <span class="badge role"><span class="lang-en">First Author</span><span class="lang-zh">第一作者</span></span>
+              </div>
+              <h3 class="slide-title">Continual Fine-Tuning of Trajectory Predictors for Edge-Case Safety Testing: Balancing Safety-Critical Adaptation and Naturalistic Stability</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+              <p class="pub-summary">
+                <span class="lang-en">Collected <strong>3,295 critical interaction demonstrations</strong> from 54 human drivers and adapted pretrained <strong>QCNet</strong> via Fisher-based Elastic Weight Consolidation (EWC), reducing long-tail final displacement error by up to <strong>52.6%</strong> while limiting naturalistic prediction degradation to <strong>2.2–7.8%</strong>.</span>
+                <span class="lang-zh">采集 54 位驾驶员的 <strong>3,295 条高危交互示范数据</strong>，基于 Fisher 信息矩阵 EWC 对预训练 <strong>QCNet</strong> 进行持续微调，将长尾场景终点预测误差降低最高 <strong>52.6%</strong>，同时将自然驾驶场景性能退化严格控制在 <strong>2.2–7.8%</strong>。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">3,295 Demos · 54 Drivers</span>
+                <span class="stat-chip">-52.6% Long-Tail FDE</span>
+                <span class="stat-chip">2.2–7.8% NDE Degradation</span>
+                <span class="stat-chip">QCNet + Fisher-EWC</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 5: CovSOTIF (NEW PAPER + 2 FIGURES!) -->
+          <div class="carousel-slide" data-slide="4">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="framework">
+                <img
+                  src="assets/img/covsotif-framework.webp"
+                  alt="CovSOTIF Framework Overview: Static and Dynamic ODD Coverage with Multi-LLM Compilation"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="CovSOTIF (Submitted to IEEE IV 2027): Integrating submodular static ODD sub-map selection, SOTIF triggering condition analysis, and multi-LLM (Qwen2-7B LoRA + RAG) compilation into executable six-layer scenarios."
+                  data-caption-zh="CovSOTIF（IEEE IV 2027 在投）：集成静态 ODD 子模选图、动态 SOTIF 触发条件分析与多 LLM（Qwen2-7B LoRA + RAG）六层可执行场景自动编译闭环。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <div class="media-pane" data-pane="carla">
+                <img
+                  src="assets/img/covsotif-cases.webp"
+                  alt="CovSOTIF Representative Concrete SOTIF Scenarios in CARLA"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="Representative concrete SOTIF scenarios compiled by CovSOTIF in CARLA 0.9.15 (Bench2Drive) and evaluated across TCP, UniAD, and ADMLP."
+                  data-caption-zh="CovSOTIF 编译生成的 6 类 CARLA 实测高危 SOTIF 具体场景（夜间低照度、低能见度事故与行人横穿等），用于闭环评估 TCP、UniAD 与 ADMLP 端到端系统。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-subtabs">
+              <div class="media-tabs">
+                <button type="button" class="media-tab active" data-pane="framework">
+                  <span class="lang-en">Framework Overview</span><span class="lang-zh">方法框架图</span>
+                </button>
+                <button type="button" class="media-tab" data-pane="carla">
+                  <span class="lang-en">CARLA Concrete Scenarios</span><span class="lang-zh">CARLA 闭环场景案例</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge review">Submitted to IEEE IV 2027</span>
+                <span class="badge venue">CovSOTIF · Multi-LLM</span>
+              </div>
+              <h3 class="slide-title">CovSOTIF: ODD-Coverage-Driven Scenario Generation for SOTIF Testing of End-to-End Autonomous Driving Systems</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+              <p class="pub-summary">
+                <span class="lang-en">Formulates static ODD road-context selection as submodular feature-coverage maximization (achieving <strong>&gt;90% / 100% coverage</strong> across 136 CARLA Town03 sub-maps with just 3–4 candidates) and builds a multi-LLM compiler with RAG and <strong>Qwen2-7B LoRA</strong> (<strong>87.5%</strong> macro accuracy) to expose SOTIF failures in <strong>TCP, UniAD, and ADMLP</strong>.</span>
+                <span class="lang-zh">将静态 ODD 道路选择建模为子模特征覆盖优化（仅需 3–4 个子地图即覆盖 136 个候选区域中 <strong>93.3%–100%</strong> 静态特征），并构建融合 RAG 与 <strong>Qwen2-7B LoRA</strong> 的多 LLM 场景编译器（宏观编译准确率 <strong>87.5%</strong>），在 CARLA 闭环中系统暴露 <strong>TCP、UniAD 与 ADMLP</strong> 的潜在 SOTIF 风险。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">&gt;90% ODD Coverage (3–4 Sub-maps)</span>
+                <span class="stat-chip">87.5% Qwen2-7B LoRA Accuracy</span>
+                <span class="stat-chip">TCP · UniAD · ADMLP (CARLA)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 6: H-SDP (ECCV 2026 Workshop) -->
+          <div class="carousel-slide" data-slide="5">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="fig">
+                <img
+                  src="assets/img/hsdp-framework.webp"
+                  alt="H-SDP Multi-Dimension Human-Centric Evaluation and Trajectory Safety Guardrail Framework"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="H-SDP (ECCV 2026 Workshop): Decomposing 20+ human-inspired defensive driving obligations across Perception, Decision, and Control for comprehensive ADS diagnosis and real-time trajectory safety guardrails."
+                  data-caption-zh="H-SDP（ECCV 2026 Workshop）：基于自然驾驶认知基准分解感知、决策、控制三阶段20余项防御性驾驶过程规范，应用于自动驾驶系统综合诊断与实时轨迹安全护栏。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge venue">ECCV 2026 Workshop</span>
+                <span class="badge role">H-SDP</span>
+              </div>
+              <h3 class="slide-title">H-SDP: Human-Factor-Based Safe Driving Procedures for Process-Level ADS Evaluation and Trajectory Safety Guardrails</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+              <p class="pub-summary">
+                <span class="lang-en">Process-level human-centric safety framework quantifying compliance with <strong>20+ defensive driving obligations</strong> across perception, decision, and control—applied both for fine-grained ADS diagnosis and as a runtime <strong>Trajectory Safety Guardrail</strong> in <strong>Autoware</strong> and <strong>OpenDriveVLA</strong>.</span>
+                <span class="lang-zh">提出面向过程安全的 <strong>H-SDP</strong> 人因框架，量化评估感知、决策与控制三阶段 <strong>20+ 项类人防御性驾驶规范</strong>，既输出多维诊断报告，又可作为在线<strong>轨迹安全护栏</strong>显著降低 <strong>Autoware</strong> 与 <strong>OpenDriveVLA</strong> 的碰撞风险。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">20+ Defensive Driving Obligations</span>
+                <span class="stat-chip">Autoware &amp; OpenDriveVLA</span>
+                <span class="stat-chip">Runtime Trajectory Guardrail</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 7: AAP 2025 -->
+          <div class="carousel-slide" data-slide="6">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="fig">
+                <img
+                  src="assets/img/aap-framework.webp"
+                  alt="AAP 2025 Functional Boundary Search and Tracking Framework"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="Accident Analysis & Prevention (2025): Two-stage framework combining Prior-Informed MPGA high-dimensional safety-margin library generation with real-time MPC-based System Functional Boundary Tracking (SFBT)."
+                  data-caption-zh="Accident Analysis & Prevention（2025）：结合先验引导多种群遗传算法（MPGA）高维安全边缘场景库生成，以及基于在线偏差补偿的系统功能边界实时追踪（SFBT）。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge venue">Accident Analysis &amp; Prevention · 2025</span>
+                <span class="badge role"><span class="lang-en">First Author</span><span class="lang-zh">第一作者</span></span>
+              </div>
+              <h3 class="slide-title">High-Dimensional Functional Boundaries Search for Deviation-Robust Testing of Autonomous Driving System</h3>
+              <p class="pub-authors"><span class="me">Yunwei Li</span>, Siyu Wu, Anran Wang, L. Yang, Hong Wang, Jun Li, Chaosheng Huang</p>
+              <p class="pub-summary">
+                <span class="lang-en">Combines a 123-dimensional genetic scenario encoding searched via Multi-Population Genetic Algorithm (MPGA) with a 20 Hz MPC-based <strong>System Functional Boundary Tracking (SFBT)</strong> compensator to dynamically realign safety-margin test cases to arbitrary black-box SUT behavioral deviations.</span>
+                <span class="lang-zh">设计 123 维高维场景基因编码与多种群遗传算法（MPGA）生成多样化安全边缘场景库，并提出 20 Hz 在线<strong>系统功能边界追踪（SFBT）</strong>偏差补偿器，实现跨不同激进/保守风格被测黑盒系统的零重跑自适应边界对齐。</span>
+              </p>
+              <div class="pub-highlights">
+                <span class="stat-chip">Vol. 221, 108156</span>
+                <span class="stat-chip">123-D Scenario Encoding</span>
+                <span class="stat-chip">20 Hz Real-Time SFBT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 8: Survey Graphical Abstract -->
+          <div class="carousel-slide" data-slide="7">
+            <div class="carousel-visual-stage">
+              <button type="button" class="stage-arrow prev" data-carousel-prev aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <div class="media-pane active" data-pane="fig">
+                <img
+                  src="assets/img/survey-paradigm.svg"
+                  alt="Paradigm Shift: Past Validation-Oriented vs Future Development-Oriented ADS Testing"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="Graphical Abstract: Evolution from Validation-Oriented Testing (modular white-box, low-dimensional sampling, binary pass/fail) to Development-Oriented Testing (end-to-end black-box, generative boundary exploration, continuous growth)."
+                  data-caption-zh="面向开发的自动驾驶测试综述图文摘要：对比传统验证导向测试与未来开发导向测试在测试对象、过程与产出上的范式跃迁。"
+                />
+                <span class="zoom-hint"><span class="lang-en">Click to zoom</span><span class="lang-zh">点击放大</span></span>
+              </div>
+              <button type="button" class="stage-arrow next" data-carousel-next aria-label="Next slide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="slide-meta">
+              <div class="pub-badges">
+                <span class="badge standard"><span class="lang-en">Survey Graphical Abstract</span><span class="lang-zh">综述图文摘要</span></span>
+              </div>
+              <h3 class="slide-title">
+                <span class="lang-en">From Validation-Oriented to Development-Oriented ADS Testing</span>
+                <span class="lang-zh">面向开发与持续演进的自动驾驶测试新范式</span>
+              </h3>
+              <p class="pub-summary">
+                <span class="lang-en">Synthesizes the paradigm shift from modular white-box pass/fail verification toward high-dimensional generative boundary exploration (Diffusion, VAEs, LLMs) and closed-loop continual growth for end-to-end black-box autonomous driving systems.</span>
+                <span class="lang-zh">系统梳理自动驾驶测试从“传统模块化白盒通过性验证”向“端到端黑盒系统高维可控生成、系统功能边界探索与数据驱动持续成长”范式迁移的整体脉络。</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- 8-Item Quick Selector Strip -->
+          <div class="carousel-selector" role="tablist" aria-label="Select featured work">
+            <button type="button" class="selector-pill active" role="tab" aria-selected="true">
+              <span class="selector-num">01 · ICRA 2026</span>
+              <span class="selector-name">SPATSG + Video</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">02 · TR-C Sub.</span>
+              <span class="selector-name">SinD 2.0 Engine</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">03 · Under Review</span>
+              <span class="selector-name">NaFR-Diff</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">04 · ITSC 2026</span>
+              <span class="selector-name">Edge-Case Pred.</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">05 · IV 2027 Sub.</span>
+              <span class="selector-name">CovSOTIF (LLM)</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">06 · ECCV'26 W</span>
+              <span class="selector-name">H-SDP Guardrail</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">07 · AAP 2025</span>
+              <span class="selector-name">SFB Tracking</span>
+            </button>
+            <button type="button" class="selector-pill" role="tab" aria-selected="false">
+              <span class="selector-num">08 · Survey</span>
+              <span class="selector-name">Testing Paradigm</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ===================== FULL PUBLICATIONS INDEX ===================== -->
+        <div class="pub-index-header">
+          <h3 class="sub-heading">
+            <span class="lang-en">Full Publications &amp; Manuscripts</span>
+            <span class="lang-zh">完整论文与在投工作列表</span>
+          </h3>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter publications">
+            <button class="filter-btn active" type="button" data-filter="all">
+              <span class="lang-en">All</span><span class="lang-zh">全部</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="generative">
+              <span class="lang-en">Generative Simulation</span><span class="lang-zh">生成式仿真</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="safety">
+              <span class="lang-en">Safety &amp; SOTIF</span><span class="lang-zh">安全边界与评估</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="prediction">
+              <span class="lang-en">Prediction &amp; LLMs</span><span class="lang-zh">轨迹预测与大模型</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pub-list">
+          <!-- 1. ICRA 2026 -->
+          <article class="pub-row" data-tags="generative safety">
+            <div class="pub-badges">
+              <span class="badge venue">IEEE ICRA 2026</span>
+              <span class="badge role"><span class="lang-en">Co-First Author</span><span class="lang-zh">共同第一作者</span></span>
+            </div>
+            <h4 class="pub-title">Semantic-Level Conflict Traffic Scenario Generation via Spatiotemporal Polygon Anchors</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li*</span>, Anran Wang*, Siyu Wu, Shengjie Fu, Shuo Feng, Hong Wang, Jun Li</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="0">
+                <span class="lang-en">View Visual &amp; Video ↑</span><span class="lang-zh">轮播大图与视频 ↑</span>
+              </button>
+              <a class="pub-link" href="https://ieeexplore.ieee.org/document/11696683" target="_blank" rel="noopener noreferrer">Paper (IEEE)</a>
+              <button type="button" class="pub-link" data-bib-toggle="bib-spatsg" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-spatsg" class="bibtex-box">
+              <button type="button" class="copy-bib-btn">Copy</button>
+              <pre>@inproceedings{li2026spatsg,
+  title={Semantic-Level Conflict Traffic Scenario Generation via Spatiotemporal Polygon Anchors},
+  author={Li, Yunwei and Wang, Anran and Wu, Siyu and Fu, Shengjie and Feng, Shuo and Wang, Hong and Li, Jun},
+  booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+  year={2026}
+}</pre>
+            </div>
+          </article>
+
+          <!-- 2. ITSC 2026 -->
+          <article class="pub-row" data-tags="prediction safety">
+            <div class="pub-badges">
+              <span class="badge venue">IEEE ITSC 2026</span>
+              <span class="badge role"><span class="lang-en">First Author</span><span class="lang-zh">第一作者</span></span>
+            </div>
+            <h4 class="pub-title">Continual Fine-Tuning of Trajectory Predictors for Edge-Case Safety Testing: Balancing Safety-Critical Adaptation and Naturalistic Stability</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="3">
+                <span class="lang-en">View Framework ↑</span><span class="lang-zh">轮播大图 ↑</span>
+              </button>
+              <button type="button" class="pub-link" data-bib-toggle="bib-itsc" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-itsc" class="bibtex-box">
+              <button type="button" class="copy-bib-btn">Copy</button>
+              <pre>@inproceedings{li2026continual,
+  title={Continual Fine-Tuning of Trajectory Predictors for Edge-Case Safety Testing: Balancing Safety-Critical Adaptation and Naturalistic Stability},
+  author={Li, Yunwei and others},
+  booktitle={IEEE International Conference on Intelligent Transportation Systems (ITSC)},
+  year={2026}
+}</pre>
+            </div>
+          </article>
+
+          <!-- 3. SinD 2.0 -->
+          <article class="pub-row" data-tags="generative safety">
+            <div class="pub-badges">
+              <span class="badge review">TR-C (Submitted)</span>
+              <span class="badge role"><span class="lang-en">First Author</span><span class="lang-zh">第一作者</span></span>
+            </div>
+            <h4 class="pub-title">SinD 2.0: Safety-Critical Data Engine, Closed-Loop Simulation &amp; 3DGS Ego-View Rendering</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="1">
+                <span class="lang-en">View Framework ↑</span><span class="lang-zh">轮播大图 ↑</span>
+              </button>
+              <a class="pub-link" href="https://arxiv.org/pdf/2607.16943" target="_blank" rel="noopener noreferrer">Preprint (arXiv)</a>
+              <a class="pub-link" href="https://github.com/SOTIF-AVLab/SinD/tree/main" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- 4. ECCV 2026 Workshop -->
+          <article class="pub-row" data-tags="safety prediction">
+            <div class="pub-badges">
+              <span class="badge venue">ECCV 2026 Workshop</span>
+              <span class="badge role">H-SDP</span>
+            </div>
+            <h4 class="pub-title">H-SDP: Human-Factor-Based Safe Driving Procedures for Process-Level ADS Evaluation and Trajectory Safety Guardrails</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="5">
+                <span class="lang-en">View Framework ↑</span><span class="lang-zh">轮播大图 ↑</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. CovSOTIF -->
+          <article class="pub-row" data-tags="prediction safety generative">
+            <div class="pub-badges">
+              <span class="badge review">Submitted to IEEE IV 2027</span>
+              <span class="badge venue">CovSOTIF</span>
+            </div>
+            <h4 class="pub-title">CovSOTIF: ODD-Coverage-Driven Scenario Generation for SOTIF Testing of End-to-End Autonomous Driving Systems</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="4">
+                <span class="lang-en">View Framework &amp; CARLA Cases ↑</span><span class="lang-zh">轮播大图与案例 ↑</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. NaFR-Diff -->
+          <article class="pub-row" data-tags="generative safety">
+            <div class="pub-badges">
+              <span class="badge review"><span class="lang-en">Under Review</span><span class="lang-zh">在投工作</span></span>
+              <span class="badge venue">NaFR-Diff</span>
+            </div>
+            <h4 class="pub-title">Narrow-Feasible-Region Traffic Scenario Generation via Active Sampling and Guided Trajectory Diffusion</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li</span> et al.</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="2">
+                <span class="lang-en">View Framework &amp; Cases ↑</span><span class="lang-zh">轮播大图与对比 ↑</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. AAP 2025 -->
+          <article class="pub-row" data-tags="safety">
+            <div class="pub-badges">
+              <span class="badge venue">Accident Analysis &amp; Prevention · 2025</span>
+              <span class="badge role"><span class="lang-en">First Author</span><span class="lang-zh">第一作者</span></span>
+            </div>
+            <h4 class="pub-title">High-Dimensional Functional Boundaries Search for Deviation-Robust Testing of Autonomous Driving System</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li</span>, Siyu Wu, Anran Wang, L. Yang, Hong Wang, Jun Li, Chaosheng Huang</p>
+            <div class="pub-links">
+              <button type="button" class="pub-link accent-link" data-jump-slide="6">
+                <span class="lang-en">View Framework ↑</span><span class="lang-zh">轮播大图 ↑</span>
+              </button>
+              <button type="button" class="pub-link" data-bib-toggle="bib-aap" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-aap" class="bibtex-box">
+              <button type="button" class="copy-bib-btn">Copy</button>
+              <pre>@article{li2025highdimensional,
+  title={High-dimensional functional boundaries search for deviation-robust testing of autonomous driving system},
+  author={Li, Yunwei and Wu, Siyu and Wang, Anran and Yang, L. and Wang, Hong and Li, Jun and Huang, Chaosheng},
+  journal={Accident Analysis \&amp; Prevention},
+  volume={221},
+  pages={108156},
+  year={2025},
+  publisher={Elsevier}
+}</pre>
+            </div>
+          </article>
+
+          <!-- 8. IEEE IV 2024 -->
+          <article class="pub-row" data-tags="safety">
+            <div class="pub-badges">
+              <span class="badge venue">IEEE IV 2024</span>
+              <span class="badge role"><span class="lang-en">Co-First Author</span><span class="lang-zh">共同第一作者</span></span>
+            </div>
+            <h4 class="pub-title">Adaptive Mining of Failure Scenarios for Autonomous Driving Systems Based on Multi-Population Genetic Algorithm</h4>
+            <p class="pub-authors"><span class="me">Yunwei Li*</span>, Siyu Wu*, Hong Wang</p>
+            <p class="pub-summary" style="margin-bottom:10px;">
+              <span class="lang-en">Multi-objective failure scenario discovery balancing risk criticality, traffic realism, and structural diversity via adaptive multi-population evolution and periodic elite migration (pp. 2458–2464).</span>
+              <span class="lang-zh">提出基于多种群遗传算法与周期性精英迁移机制的自适应失效场景挖掘方法，在保证交通行为合理性的前提下高效探索高维多样化自动驾驶失效边界（pp. 2458–2464）。</span>
+            </p>
+            <div class="pub-links">
+              <button type="button" class="pub-link" data-bib-toggle="bib-iv24" aria-expanded="false">BibTeX</button>
+            </div>
+            <div id="bib-iv24" class="bibtex-box">
+              <button type="button" class="copy-bib-btn">Copy</button>
+              <pre>@inproceedings{li2024adaptive,
+  title={Adaptive Mining of Failure Scenarios for Autonomous Driving Systems Based on Multi-population Genetic Algorithm},
+  author={Li, Yunwei and Wu, Siyu and Wang, Hong},
+  booktitle={2024 IEEE Intelligent Vehicles Symposium (IV)},
+  pages={2458--2464},
+  year={2024}
+}</pre>
+            </div>
+          </article>
+
+          <!-- 9. OnSite & World Model Visual Testing -->
+          <article class="pub-row" data-tags="generative">
+            <div class="pub-badges">
+              <span class="badge standard"><span class="lang-en">Applied World Models</span><span class="lang-zh">世界模型与竞赛实践</span></span>
+            </div>
+            <h4 class="pub-title">
+              <span class="lang-en">Multi-Camera Visual Test Scenario Synthesis for OnSite Competition</span>
+              <span class="lang-zh">面向 OnSite 竞赛的多视角视频测试场景构建</span>
+            </h4>
+            <p class="pub-summary" style="margin-bottom:0;">
+              <span class="lang-en">Built closed-loop and photorealistic multi-camera test scenarios using <strong>DriveArena</strong>, <strong>SUMO</strong>, and <strong>DreamForge</strong> video generation, alongside hands-on exploration with <strong>Cosmos</strong>, <strong>MagicDrive</strong>, and 3D Gaussian Splatting.</span>
+              <span class="lang-zh">综合利用 <strong>DriveArena</strong>、<strong>SUMO</strong> 与 <strong>DreamForge</strong> 多视角视频生成构建高逼真闭环测试场景，并结合 <strong>Cosmos</strong>、<strong>MagicDrive</strong> 与 3D 高斯泼溅开展生成式仿真实践。</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Standards & International Regulatory Engagement
+         ==================================================================== -->
+    <section id="standards" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">
+              <span class="lang-en">International Standards &amp; Regulatory Impact</span>
+              <span class="lang-zh">国际法规、标准制定与行业实践</span>
+            </h2>
+            <p class="section-subtitle">
+              <span class="lang-en">Translating SOTIF academic methodology into UNECE global regulations and national ADS safety standards.</span>
+              <span class="lang-zh">推动预期功能安全（SOTIF）学术方法落地联合国国际法规、中国国家标准与 L3 准入测试实践。</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="standards-card">
+          <div class="standards-top">
+            <div class="standards-lead">
+              <div class="pub-badges">
+                <span class="badge standard">UNECE WP.29 / GRVA</span>
+                <span class="badge venue">GRVA-23-43 / Add.1</span>
+              </div>
+              <h3>
+                <span class="lang-en">SOTIF Index for ADS Safety Performance Evaluation</span>
+                <span class="lang-zh">自动驾驶预期功能安全（SOTIF）评价指数体系与场景清单</span>
+              </h3>
+              <p>
+                <span class="lang-en">
+                  Developed a systematic SOTIF evaluation index spanning the full Operational Design Domain (ODD) lifecycle—<strong>ADS Feature Activation</strong>, <strong>Feature Operation under Disturbances</strong> (environment, traffic, control, human misuse), and <strong>Safe Deactivation / Fallback to MRC</strong>. Presented at the 23rd session of <strong>UNECE WP.29/GRVA</strong> and publicly archived as a 210-page post-session informal document (<code>GRVA-23-43/Add.1</code>).
+                </span>
+                <span class="lang-zh">
+                  构建覆盖自动驾驶全运行周期的 SOTIF 评价指数体系，系统涵盖 <strong>ODD 内外功能激活评估</strong>、<strong>运行期多维扰动测试</strong>（环境、交通流、控制扰动与人为误用）及 <strong>超 ODD 功能退出与最小风险状态（MRC）接管</strong>。相关成果（210页完整框架与场景设计清单）代表中国/清华大学在联合国 <strong>UNECE WP.29/GRVA 第23次会议</strong>汇报并作为正式公开文件（<code>GRVA-23-43/Add.1</code>）归档发布。
+                </span>
+              </p>
+              <a
+                class="pub-link"
+                href="https://unece.org/transport/events/wp29grva-working-party-automatedautonomous-and-connected-vehicles-23rd-session"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span class="lang-en">View UNECE WP.29/GRVA 23rd Session</span>
+                <span class="lang-zh">查看 UNECE WP.29/GRVA 官网会议页面</span>
+              </a>
+            </div>
+
+            <ul class="standards-list">
+              <li>
+                <span class="bullet-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="lang-en"><strong>1 UN Vehicle Regulation</strong> — Contributed to drafting international ADS safety assessment provisions under UNECE WP.29.</span>
+                  <span class="lang-zh"><strong>1 项联合国汽车法规</strong> — 参与起草 UNECE WP.29 自动驾驶安全评估相关国际法规条款。</span>
+                </div>
+              </li>
+              <li>
+                <span class="bullet-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="lang-en"><strong>2 Chinese National Standards</strong> — Contributed technical evaluation methodologies and scenario protocols.</span>
+                  <span class="lang-zh"><strong>2 项中国国家标准</strong> — 参与起草智能网联汽车安全评价方法与测试场景技术规范。</span>
+                </div>
+              </li>
+              <li>
+                <span class="bullet-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="lang-en"><strong>1 Association Standard (Lead Drafter)</strong> — Led the drafting of an industry association standard on SOTIF evaluation.</span>
+                  <span class="lang-zh"><strong>1 项团体标准（牵头起草）</strong> — 主导编制面向自动驾驶预期功能安全测试的团体标准。</span>
+                </div>
+              </li>
+              <li>
+                <span class="bullet-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="lang-en"><strong>Ministry of Public Security (L3 Admission)</strong> — Contributed to national L3 autonomous vehicle admission test scenario design.</span>
+                  <span class="lang-zh"><strong>公安部 L3 准入测试</strong> — 参与中国公安部 L3 级自动驾驶车辆准入测试场景体系设计。</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="standards-gallery">
+            <figure class="gallery-figure">
+              <div class="gallery-plate">
+                <img
+                  src="assets/img/sotif-index.webp"
+                  alt="SOTIF Index Architecture: Feature Activation, Operation, and Deactivation"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="SOTIF Evaluation Index Architecture: Covering ODD boundary activation, operation under environment/traffic/control/human disturbances, and safe deactivation / fallback to MRC."
+                  data-caption-zh="自动驾驶 SOTIF 指数评估体系架构：覆盖功能激活、多维扰动运行与超 ODD 退出及 MRC 兜底全流程。"
+                />
+              </div>
+              <figcaption>
+                <span class="lang-en">SOTIF Index Architecture (Activation → Operation → Deactivation)</span>
+                <span class="lang-zh">SOTIF 指数体系架构（激活 → 运行 → 退出）</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-figure">
+              <div class="gallery-plate">
+                <img
+                  src="assets/img/unece-docs.webp"
+                  alt="210-page UNECE GRVA-23-43 Detailed Framework and Scenario Design List"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="Detailed 210-page UNECE Informal Document (GRVA-23-43/Add.1): Structured SOTIF scenario catalog with parameter ranges, topology diagrams, and risk-level grading."
+                  data-caption-zh="210页 UNECE 正式提交文件（GRVA-23-43/Add.1）节选：完整涵盖场景图谱、参数区间组合与风险等级划分。"
+                />
+              </div>
+              <figcaption>
+                <span class="lang-en">210-Page Scenario Design List (GRVA-23-43/Add.1)</span>
+                <span class="lang-zh">210页详细框架与场景设计清单（GRVA-23-43/Add.1）</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-figure">
+              <div class="gallery-plate">
+                <img
+                  src="assets/img/unece-portal.webp"
+                  alt="UNECE Official Website Document Record for GRVA-23-43/Add.1"
+                  class="zoomable"
+                  loading="lazy"
+                  data-caption-en="Official UNECE publication record: '(China / Tsinghua) POST SESSION document - SOTIF Index for ADS SOTIF Performance Evaluation' (GRVA-23-43/Add.1, Published June 2026)."
+                  data-caption-zh="联合国 UNECE 官网正式发布页面截图：GRVA-23-43/Add.1（China / Tsinghua，2026年6月公开）。"
+                />
+              </div>
+              <figcaption>
+                <span class="lang-en">Official UNECE Portal Record (Published Jun 2026)</span>
+                <span class="lang-zh">UNECE 官网公开归档页面（2026年6月发布）</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Industry & Engineering Experience
+         ==================================================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">
+              <span class="lang-en">Industry &amp; Engineering Experience</span>
+              <span class="lang-zh">产业实习与全栈工程经历</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="exp-stack">
+          <!-- Xiaomi AI Lab -->
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-org">
+                  <span class="lang-en">Xiaomi AI Lab</span>
+                  <span class="lang-zh">小米 AI 实验室（Xiaomi AI Lab）</span>
+                </h3>
+                <p class="exp-role">
+                  <span class="lang-en">LLM Post-Training Algorithm Intern</span>
+                  <span class="lang-zh">大模型后训练算法实习生</span>
+                </p>
+              </div>
+              <span class="exp-period">Jun 2025 – Aug 2025</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                <span class="lang-en">
+                  Architected a <strong>vLLM-based GAPO reinforcement learning pipeline</strong> for <strong>QwQ-32B</strong> targeting EV charging fault diagnosis, incorporating majority-vote pseudo-labeling, a four-component reward (format, structure, reasoning, accuracy), and collapse-prevention filtering.
+                </span>
+                <span class="lang-zh">
+                  主导搭建面向新能源汽车充电故障诊断的 <strong>vLLM + GAPO 强化学习后训练管线</strong>（基座模型 QwQ-32B），设计多数投票伪标签机制、四维复合奖励函数（格式、结构、推理、准确率）与防坍塌过滤策略。
+                </span>
+              </li>
+              <li>
+                <span class="lang-en">
+                  Achieved <strong>89.7% test accuracy</strong> and boosted structured output compliance from <strong>65% to 98%</strong>, while preserving or slightly improving general reasoning and coding benchmarks on <strong>MATH</strong> and <strong>HumanEval</strong>.
+                </span>
+                <span class="lang-zh">
+                  将领域测试准确率提升至 <strong>89.7%</strong>，结构化输出合规率由 <strong>65% 跃升至 98%</strong>，同时保持并小幅提升了模型在 <strong>MATH</strong> 与 <strong>HumanEval</strong> 通用基准上的表现。
+                </span>
+              </li>
+            </ul>
+            <div class="pub-highlights" style="margin-bottom:0;">
+              <span class="stat-chip">QwQ-32B · vLLM GAPO RL</span>
+              <span class="stat-chip">89.7% Test Accuracy</span>
+              <span class="stat-chip">65% → 98% Compliance</span>
+              <span class="stat-chip">MATH &amp; HumanEval Preserved</span>
+            </div>
+          </div>
+
+          <!-- BIT Formula Student Driverless -->
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-org">
+                  <span class="lang-en">BIT Formula Student Driverless (BITFSD)</span>
+                  <span class="lang-zh">北京理工大学无人驾驶方程式赛车队（BITFSD）</span>
+                </h3>
+                <p class="exp-role">
+                  <span class="lang-en">Autonomous Systems Team Lead · 3× Consecutive FSAC National Champion</span>
+                  <span class="lang-zh">无人系统负责人 · 全国大学生无人驾驶方程式大赛三连冠（2020–2022）</span>
+                </p>
+              </div>
+              <div class="exp-right">
+                <a
+                  class="pub-link accent-link"
+                  href="https://github.com/bitfsd/fssim"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  <span>GitHub · bitfsd/fssim</span>
+                </a>
+                <span class="exp-period">2019 – 2023</span>
+              </div>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                <span class="lang-en">
+                  Led the full-stack autonomous driving software &amp; systems team to <strong>three consecutive FSAC National Championships (2020–2022)</strong>. Engineered an automated <strong>LO-RANSAC LiDAR–camera extrinsic calibration</strong> tool, accelerating trackside calibration from <strong>6 hours down to 5 minutes (up to 72× faster)</strong>.
+                </span>
+                <span class="lang-zh">
+                  负责无人驾驶全栈研发与实车集成，带领车队斩获 <strong>2020–2022 连续三届中国大学生无人驾驶方程式大赛（FSAC）全国总冠军</strong>；独立开发自动化 <strong>LO-RANSAC 激光雷达-相机联合外参标定工具</strong>，将赛场标定耗时从 <strong>6 小时缩短至 5 分钟（最高提速 72 倍）</strong>。
+                </span>
+              </li>
+              <li>
+                <span class="lang-en">
+                  Designed the vehicle finite state machine, <strong>Dempster–Shafer evidence-theory fault detection &amp; fallback</strong>, and contributed across hardware sensor synchronization, cone perception, <strong>Model Predictive Control (MPC)</strong>, four-wheel independent torque allocation, and Bayesian MPC hyperparameter tuning.
+                </span>
+                <span class="lang-zh">
+                  设计整车状态机与基于 <strong>Dempster–Shafer 证据理论的故障检测与安全降级系统</strong>，并深度参与多传感器硬件时间同步、锥桶检测感知、<strong>模型预测控制（MPC）</strong>、四轮独立扭矩分配与贝叶斯 MPC 自动调参。
+                </span>
+              </li>
+            </ul>
+            <div class="pub-highlights">
+              <span class="stat-chip">3× FSAC Champion (2020–2022)</span>
+              <span class="stat-chip">72× Faster Calibration (6h → 5m)</span>
+              <span class="stat-chip">Full-Stack Perception · SLAM · MPC</span>
+            </div>
+
+            <!-- Rich Formula Student Media Showcase -->
+            <div class="fsac-media-grid">
+              <div class="fsac-video-box">
+                <div class="fsac-video-frame">
+                  <video controls preload="none" playsinline poster="assets/img/bitfsd-poster.webp">
+                    <source src="assets/video/bitfsd-telemetry.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <span class="fsac-caption">
+                  <span class="lang-en">Onboard telemetry demo (BITFSD Smart Shark X): real-time cone detection, planned trajectory, 4WD torque &amp; SLAM map.</span>
+                  <span class="lang-zh">实车第一视角遥测演示（BITFSD 无人赛车）：实时锥桶感知、规划轨迹、四轮扭矩分配与 SLAM 建图。</span>
+                </span>
+              </div>
+
+              <figure class="fsac-photo-box">
+                <div class="fsac-photo-frame">
+                  <img
+                    src="assets/img/bitfsd-car.webp"
+                    alt="BIT Formula Student Driverless A01 Autonomous Racecar on Track"
+                    class="zoomable"
+                    data-photo="true"
+                    loading="lazy"
+                    data-caption-en="BIT Formula Student Driverless A01 autonomous racecar competing on track at Formula Student China 2022."
+                    data-caption-zh="2022 中国大学生无人驾驶方程式赛场：北京理工大学 A01 无人驾驶赛车自主巡迹行驶。"
+                  />
+                </div>
+                <figcaption class="fsac-caption">
+                  <span class="lang-en">BIT A01 autonomous racecar on track (FSAC 2022)</span>
+                  <span class="lang-zh">BIT A01 无人赛车实车赛道运行（FSAC 2022）</span>
+                </figcaption>
+              </figure>
+
+              <figure class="fsac-photo-box">
+                <div class="fsac-photo-frame">
+                  <img
+                    src="assets/img/bitfsd-debug.webp"
+                    alt="Trackside Autonomous Systems Debugging at Formula Student China 2022"
+                    class="zoomable"
+                    data-photo="true"
+                    loading="lazy"
+                    data-caption-en="Trackside full-stack autonomy debugging &amp; calibration before dynamic events at Formula Student China 2022."
+                    data-caption-zh="2022 FSAC 赛场动态赛前实车无人系统联调与标定现场。"
+                  />
+                </div>
+                <figcaption class="fsac-caption">
+                  <span class="lang-en">Trackside autonomy systems debugging (FSAC 2022)</span>
+                  <span class="lang-zh">赛场无人系统实车调试现场（FSAC 2022）</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Beyond Research — Original Music
+         ==================================================================== -->
+    <section id="music" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">
+              <span class="lang-en">Beyond Research · Original Music</span>
+              <span class="lang-zh">科研之外 · 个人原创音乐</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="music-card">
+          <div class="music-vinyl" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+            </svg>
+          </div>
+
+          <div class="music-body">
+            <div class="pub-badges">
+              <span class="badge music">
+                <span class="lang-en">1st Place · Original Music Track</span>
+                <span class="lang-zh">原创组冠军</span>
+              </span>
+              <span class="badge role">
+                <span class="lang-en">33rd Tsinghua Campus Singer Competition</span>
+                <span class="lang-zh">第33届清华大学校园歌手大赛</span>
+              </span>
+            </div>
+            <h3>
+              <span class="lang-en">Champion, Original Songwriting Track — 33rd Tsinghua University Campus Singer Competition</span>
+              <span class="lang-zh">第33届清华大学校园歌手大赛 · 原创组冠军</span>
+            </h3>
+            <p>
+              <span class="lang-en">
+                Outside of autonomous driving research, I write and perform original music. Feel free to listen to my original track released on NetEase Cloud Music.
+              </span>
+              <span class="lang-zh">
+                科研之余热爱词曲创作与音乐表达，曾获<strong>第33届清华大学校园歌手大赛原创组冠军</strong>。欢迎在网易云音乐收听我的个人原创作品。
+              </span>
+            </p>
+          </div>
+
+          <a
+            class="music-cta"
+            href="https://music.163.com/#/song?id=1466276732"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+            <span class="lang-en">Listen on NetEase Music</span>
+            <span class="lang-zh">前往网易云音乐收听</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="lang-en">© 2026 Yunwei Li · School of Vehicle and Mobility, Tsinghua University.</span>
+        <span class="lang-zh">© 2026 李云巍（Yunwei Li）· 清华大学车辆与运载学院。</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:li-yw23@mails.tsinghua.edu.cn">Email</a>
+        <a href="https://scholar.google.com/citations?user=xK7gxN4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://github.com/SOTIF-AVLab/SinD/tree/main" target="_blank" rel="noopener noreferrer">SinD GitHub</a>
+        <a href="https://github.com/bitfsd/fssim" target="_blank" rel="noopener noreferrer">BITFSD GitHub</a>
+        <a href="https://music.163.com/#/song?id=1466276732" target="_blank" rel="noopener noreferrer">
+          <span class="lang-en">Original Music</span><span class="lang-zh">原创音乐</span>
+        </a>
+        <a href="#top"><span class="lang-en">Back to top ↑</span><span class="lang-zh">返回顶部 ↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- High-Resolution Figure Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">×</button>
+    <div class="lightbox-content">
+      <div id="lightbox-img-wrap" class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
